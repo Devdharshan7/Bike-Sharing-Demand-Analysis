@@ -13,9 +13,9 @@ st.set_page_config(
 # Load trained model
 @st.cache_resource
 def load_model():
-    return joblib.load("bike_model.joblib")
+    return joblib.load("bike_model_compressed.joblib")
 
-model = load_model()
+model = joblib.load("bike_model_compressed.joblib")
 
 # Dashboard title
 st.title("Bike Sharing Demand Analysis")
